@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Date,Amount,Tax,Total,Currency
+736951,"Beverages and Catering",2017-09-23,39175,7835,47010,CAD
+223522,"Beverages and Catering",2017-09-10,26631,5326.2,31957.2,CAD
+535450,"Concierge Services",2017-09-02,4358,871.6,5229.6,RON

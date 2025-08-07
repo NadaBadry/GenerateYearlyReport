@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+737385,"IT Support",4858,971.6,5829.6,RON,2017-07-17
+543502,"Professional Services",146317,29263.4,175580,EUR,2017-07-23
+554925,"Professional Services",50848,10169.6,61017.6,USD,2017-07-17

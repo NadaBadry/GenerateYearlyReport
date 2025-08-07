@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Date,Amount,Tax,Total,Currency
+942831,"Concierge Services",2017-07-22,219428,43885.6,263314,EUR
+919345,"IT Support",2017-07-09,123443,24688.6,148132,RON
+933006,"Concierge Services",2017-07-21,274958,54991.6,329950,EUR

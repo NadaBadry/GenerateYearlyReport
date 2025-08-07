@@ -1,0 +1,14 @@
+﻿{
+  "Name": "File &name",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "V_4YlUM_LUeG7PvJjb7zYw",
+  "Reference": "d5P55Ir0e02r3d5Yb3twhg/V_4YlUM_LUeG7PvJjb7zYw",
+  "ParentRef": "d5P55Ir0e02r3d5Yb3twhg/e2VZlrF860mVApgK-9iEzA",
+  "Created": "2025-07-24T21:35:17.9843907Z",
+  "Updated": "2025-07-24T21:35:17.9843907Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

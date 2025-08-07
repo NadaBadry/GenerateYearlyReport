@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+792177,"IT Support",221146,44229.2,265375,CAD,2017-12-03
+384412,"Professional Services",100409,20081.8,120491,RON,2017-12-05
+929083,"Professional Services",3520,704,4224,USD,2017-12-08

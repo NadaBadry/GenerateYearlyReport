@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+461963,"Professional Services",76655,15331,91986,EUR,2017-06-21
+980189,"Concierge Services",30987,6197.4,37184.4,USD,2017-06-05

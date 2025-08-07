@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Date,Amount,Tax,Total,Currency
+850553,"Professional Services",2017-01-02,222647,44529.4,267176,CAD
+651095,"Beverages and Catering",2017-01-05,379,75.8,454.8,USD
+654816,"Waste management services",2017-01-23,253885,50777,304662,USD

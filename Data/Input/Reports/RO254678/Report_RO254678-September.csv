@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+991187,"Concierge Services",123712,24742.4,148454,RON,2017-09-01
+224055,"IT Support",138998,27799.6,166798,RON,2017-09-14

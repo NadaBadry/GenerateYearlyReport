@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+505691,"Waste management services",156578,31315.6,187894,CAD,2017-04-23
+647323,"IT Support",275028,55005.6,330034,EUR,2017-04-06
+503474,"Professional Services",65138,13027.6,78165.6,EUR,2017-04-17

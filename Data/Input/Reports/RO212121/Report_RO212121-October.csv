@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+837593,"Waste management services",40431,8086.2,48517.2,RON,2017-10-23
+817792,"IT Support",182720,36544,219264,RON,2017-10-11

@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Date,Amount,Tax,Total,Currency
+555620,"Beverages and Catering",2017-01-20,240686,48137.2,288823,EUR
+908664,"Concierge Services",2017-01-03,189757,37951.4,227708,CAD

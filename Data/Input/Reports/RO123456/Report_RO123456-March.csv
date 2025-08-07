@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+581123,"Concierge Services",247747,49549.4,297296,CAD,2017-03-14
+236264,"Beverages and Catering",267740,53548,321288,CAD,2017-03-05

@@ -1,0 +1,5 @@
+InvoiceNumber,Item,Date,Amount,Tax,Total,Currency
+980371,"Waste management services",2017-08-18,50847,10169.4,61016.4,CAD
+431425,"Concierge Services",2017-08-19,46943,9388.6,56331.6,CAD
+499485,"Beverages and Catering",2017-08-14,28371,5674.2,34045.2,RON
+488620,"Waste management services",2017-08-10,296201,59240.2,355441,EUR
